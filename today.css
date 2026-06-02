@@ -1,0 +1,11 @@
+.form-container{
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 30px;
+   
+}
+body{
+    background-color: blueviolet;
+    color: antiquewhite;
+}
